@@ -1,0 +1,65 @@
+# ---- Python 通用忽略 ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- 虚拟环境 ----
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# ---- 依赖与构建 ----
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# ---- 日志与缓存 ----
+*.log
+logs/
+*.sqlite3
+*.db
+.DS_Store
+.cache/
+.ipynb_checkpoints/
+__paddle_cache__/
+tmp/
+temp/
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+.streamlit/config.toml
+
+# ---- OCR / 图像缓存 ----
+ocr_results/
+output_images/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# ---- IDE & 系统文件 ----
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# ---- OpenAI / API Keys ----
+*.key
+*.pem
+config.json
+credentials.json
+secret.json
+
+# ---- Notebook / 临时脚本 ----
+notebooks/
+*.ipynb
+sandbox/
+scratch.py
+
+# ---- 自动生成的依赖文件 ----
+requirements.txt.bak
+requirements-dev.txt
